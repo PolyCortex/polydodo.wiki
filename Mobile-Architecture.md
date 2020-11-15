@@ -57,9 +57,9 @@ Such a rigorous layered architecture may seems like a bit exaggerated but rememb
 (This is just an example, to get the idea...) Let's say we need a folder structure to support Flutter mobile and web with some specific features for the mobile version and some other for the web one.
 
 ```
-probe/dart/probe_app/lib/src/
+my_app/lib/src/
 ├── mobile/
-│   ├── views/
+│   ├── presentation/
 │   │   ├── my_feature_1_form/
 │   │   │   └── my_feature_1_form.dart
 │   │   └── .../
@@ -71,14 +71,14 @@ probe/dart/probe_app/lib/src/
 │   │   └── .../
 │   └── infrastructure/    <-- For what is really specific to mobile devices (e.g.: geolocation)
 │       ├── my_ressource/
-│       │   ├── my_ressource_dto
+│       │   ├── my_ressource_dto.dart
 │       │   └── my_ressource_repository.dart
 │       └── .../
 ├── web/
 │   ├── views/
 │   └── application/
 └── common/
-    ├── views/
+    ├── presentation/
     ├── domain/
     │   └── my_domain_1/
     │       ├── i_my_ressource_repostory.dart   <-- It's an interface to my_ressoure_repository.dart
