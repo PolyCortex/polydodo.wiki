@@ -75,3 +75,6 @@ This is the papers, journals, projects and blogs we've consulted throughout the 
 
 
 > Tsinalis, Orestis, Paul M. Matthews, Yike Guo, and Stefanos Zafeiriou. “Automatic Sleep Stage Scoring with Single-Channel EEG Using Convolutional Neural Networks.” ArXiv:1610.01683 [Cs, Stat], October 5, 2016. http://arxiv.org/abs/1610.01683.
+
+> B, van Sweden, Kemp B, Kamphuisen Ha, and Van der Velde Ea. “Alternative Electrode Placement in (Automatic) Sleep Scoring (Fpz-Cz/Pz-Oz versus C4-A1).” Sleep 13, no. 3 (June 1, 1990): 279–83. https://doi.org/10.1093/sleep/13.3.279.
+
