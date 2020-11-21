@@ -15,15 +15,16 @@ This is the papers, journals, projects and blogs we've consulted throughout the 
 
 
 > Doroshenkov, L. G., V. A. Konyshev, and S. V. Selishchev. “Classification of Human Sleep Stages Based on EEG Processing Using Hidden Markov Models.” Biomedical Engineering 41, no. 1 (January 2007): 25–28. https://doi.org/10.1007/s10527-007-0006-5.
-Fietze, Ingo. “Sleep Applications to Assess Sleep Quality.” Sleep Medicine Clinics 11, no. 4 (December 2016): 461–68. https://doi.org/10.1016/j.jsmc.2016.08.008.
 
+> Fietze, Ingo. “Sleep Applications to Assess Sleep Quality.” Sleep Medicine Clinics 11, no. 4 (December 2016): 461–68. https://doi.org/10.1016/j.jsmc.2016.08.008.
+
+> Mourtazaev, M., Kemp, B., Zwinderman, A., & Kamphuisen, H. (1995). Age and Gender Affect Different Characteristics of Slow Waves in the Sleep EEGSleep, 18, 557-64.
 
 > Fiorillo, Luigi, Alessandro Puiatti, Michela Papandrea, Pietro-Luca Ratti, Paolo Favaro, Corinne Roth, Panagiotis Bargiotas, Claudio L. Bassetti, and Francesca D. Faraci. “Automated Sleep Scoring: A Review of the Latest Approaches.” Sleep Medicine Reviews 48 (December 1, 2019): 101204. https://doi.org/10.1016/j.smrv.2019.07.007.
 
-
 > Gaponova, Tatiana. Baroquerock/Sleep-Stages-Scoring. Jupyter Notebook, 2020. https://github.com/baroquerock/sleep-stages-scoring.
-Government of Canada, Statistics Canada. “Duration and Quality of Sleep among Canadians Aged 18 to 79,” September 20, 2017. https://www150.statcan.gc.ca/n1/pub/82-003-x/2017009/article/54857-eng.htm.
 
+> Government of Canada, Statistics Canada. “Duration and Quality of Sleep among Canadians Aged 18 to 79,” September 20, 2017. https://www150.statcan.gc.ca/n1/pub/82-003-x/2017009/article/54857-eng.htm.
 
 > Imtiaz, Syed Anas, and Esther Rodriguez-Villegas. “A Low Computational Cost Algorithm for REM Sleep Detection Using Single Channel EEG.” Annals of Biomedical Engineering 42, no. 11 (2014): 2344–59. https://doi.org/10.1007/s10439-014-1085-6.
 
