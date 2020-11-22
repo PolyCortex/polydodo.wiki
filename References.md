@@ -78,3 +78,7 @@ This is the papers, journals, projects and blogs we've consulted throughout the 
 
 > B, van Sweden, Kemp B, Kamphuisen Ha, and Van der Velde Ea. “Alternative Electrode Placement in (Automatic) Sleep Scoring (Fpz-Cz/Pz-Oz versus C4-A1).” Sleep 13, no. 3 (June 1, 1990): 279–83. https://doi.org/10.1093/sleep/13.3.279.
 
+> “Brain Basics: Understanding Sleep | National Institute of Neurological Disorders and Stroke.” Accessed November 21, 2020. https://www.ninds.nih.gov/Disorders/Patient-Caregiver-Education/Understanding-Sleep.
+
+> “Sleep Deprivation and Deficiency | NHLBI, NIH.” Accessed November 21, 2020. https://www.nhlbi.nih.gov/health-topics/sleep-deprivation-and-deficiency.
+
