@@ -21,6 +21,11 @@ This workflow deletes the latest GitHub draft release. This is currently a worka
 
 ### Backend
 
+This workflow:
+- Builds a standalone executable for Windows, MacOS and Linux using `PyInstaller`
+- Creates and pushes a Docker image containing the Liunx executable
+- Uploads the different executables to a GitHub draft release
+
 ### Web
 
 ### Mobile
