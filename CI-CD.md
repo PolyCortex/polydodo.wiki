@@ -1,10 +1,22 @@
 # CI/CD
 
-In order to minimize manual labor and potential errors when building and deploying `Polydodo`, Github Actions is used for CI/CD.
+In order to minimize manual labor and avoid potential errors when building and deploying `Polydodo`, a CI/CD system is used.
 
-To achieve that, the CI/CD is divided into 4 main workflows:
+The system needs to accomplish the following tasks:
+
+- Build and deploy the webapp to a website (GitHub Pages)
+
+- Build, deploy and release the mobile to the app store
+
+- Build, deploy and release the backend to GitHub and make the latest release downloadable from the webapp
+
+- Automatically draft GitHub releases and include the mobile app and the backend into the release artifacts
+
+To achieve that, we use GitHub Actions and divide the CI/CD into 4 main workflows:
 
 ## Delete Draft Releases
+
+This workflow deletes the latest GitHub draft release. This is currently a workaround because of https://github.com/actions/upload-release-asset/pull/22
 
 ## Backend
 
