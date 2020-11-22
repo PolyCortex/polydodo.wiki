@@ -33,6 +33,12 @@ This workflow:
 
 - Builds the React web application
 
-- Deploys the web application to GitHub Pages at https://polycortex.github.io/polydodo
+- Deploys the web application to GitHub Pages at https://polycortex.github.io/polydodo when merging to master
 
 ### Mobile
+
+This workflow:
+
+- Builds the Flutter mobile application targeting Android and iOS
+
+- Uploads the Android .apk to a GitHub draft release when merging to master
