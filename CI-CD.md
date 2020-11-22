@@ -14,12 +14,13 @@ The system needs to accomplish the following tasks:
 
 To achieve that, we use GitHub Actions and divide the CI/CD into 4 main workflows:
 
-## Delete Draft Releases
+## Workflows
+### Delete Draft Releases
 
 This workflow deletes the latest GitHub draft release. This is currently a workaround because of https://github.com/actions/upload-release-asset/pull/22
 
-## Backend
+### Backend
 
-## Web
+### Web
 
-## Mobile
+### Mobile
