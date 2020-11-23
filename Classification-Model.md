@@ -1,17 +1,13 @@
-- [Automatic Sleep Scoring Model Diagram](#automatic-sleep-scoring-model-diagram)
-  - [Scientific and technical context of sleep classification](#scientific-and-technical-context-of-sleep-classification)
-  - [Dataset](#dataset)
-  - [Feature extraction](#feature-extraction)
-    - [Time-domain features](#time-domain-features)
-    - [Characteristics in the frequency domain](#characteristics-in-the-frequency-domain)
-    - [Features based on the frequency sub-bands in the time domain](#features-based-on-the-frequency-sub-bands-in-the-time-domain)
-  - [Methodology for classification model benchmarking and selection](#methodology-for-classification-model-benchmarking-and-selection)
-    - [Results](#results)
-  - [Appendix: Classification model diagram](#appendix-classification-model-diagram)
+- [Scientific and technical context of sleep classification](#scientific-and-technical-context-of-sleep-classification)
+- [Dataset](#dataset)
+- [Feature extraction](#feature-extraction)
+  - [Time-domain features](#time-domain-features)
+  - [Characteristics in the frequency domain](#characteristics-in-the-frequency-domain)
+  - [Features based on the frequency sub-bands in the time domain](#features-based-on-the-frequency-sub-bands-in-the-time-domain)
+- [Methodology for classification model benchmarking and selection](#methodology-for-classification-model-benchmarking-and-selection)
+  - [Results](#results)
+- [Appendix: Classification model diagram](#appendix-classification-model-diagram)
 
-
-
-# Automatic Sleep Scoring Model Diagram
 ## Scientific and technical context of sleep classification
 Currently, the standard for sleep stage classification in the medical field is manual classification of signals over time according to the [AASM](https://github.com/PolyCortex/polydodo/wiki/Glossary#aasm) classification guide. As mentioned in the context of the project, the certification rate among technicians who perform this work is 82.6% [Rosenberg and Van Hout, 2013]. This relatively low certification rate may explain why automatic classification methods have not yet been able to penetrate this field.
 
