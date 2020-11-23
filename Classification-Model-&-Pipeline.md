@@ -7,7 +7,7 @@
 - [📈 Methodology for classification model benchmarking and selection](#-methodology-for-classification-model-benchmarking-and-selection)
   - [🔗 Hidden Markov model](#hidden-markov-model)
   - [🏆 Results](#results)
-- [📋 Appendix: Classification pipeline diagram](#appendix-classification-pipeline-diagram)
+- [📋 Appendix - Classification pipeline diagram](#appendix-classification-pipeline-diagram)
 
 ## 🔬 Scientific and technical context of sleep classification
 Currently, the standard for sleep stage classification in the medical field is manual classification of signals over time according to the [AASM](https://github.com/PolyCortex/polydodo/wiki/Glossary#aasm) classification guide. As mentioned in the context of the project, the certification rate among technicians who perform this work is 82.6% [Rosenberg and Van Hout, 2013]. This relatively low certification rate may explain why automatic classification methods have not yet been able to penetrate this field.
@@ -70,14 +70,14 @@ In the literature, different approaches are defined in order to apply a Hidden M
 The measured variables are the stages predicted by the classifier, in our case a voting classifier composed of a random forest and a CVS. The transition and departure probability tables are calculated from the scoring data of the training and validation sets. The emission probabilities table is computed on the validation across all folds. Finally, the Viterbi algorithm is applied in order to find the most likely hidden state sequence given our emissions on our test set.
 
 
-### Results 
+### 🏆 Results 
 Full results and performance analysis are part of our react web-app available [here](https://polycortex.github.io/polydodo/#/performance)
 
 Currently, there are still some problems with the way we classify the data. Using the Sleep-EDF dataset, which is the standard in the literature for automatic sleep classification, we use data that have been scaled according to the 1968 R&K manual and that consists of 6 classes (W, REM, S1, S2, S3 and S4). However, the manual generally used today, the AASM manual (2007), is composed of 5 classes (W, REM, N1, N2, N3).  The AASM manual also suggests simply grouping the R&K classes S3 and S4 together to form the AASM class N3. In addition, the accreditation rate among electrophysiologists who perform automatic sleep classification is 82.6% [Rosenberg and Van Hout, 2013]. In order to obtain a little more information on the quality of the classification we perform, we asked the electrophysiologist to score a night's sleep from the dataset according to the standards set out by the AASM. We then compared the results obtained with those from the dataset that were scored using the R&K guide. The video discussion (in french) with the expert is available [here](https://drive.google.com/file/d/11RgOksnavKMp8yMRKy4wE2_9ebyXXhmw/view?usp=sharing)
 
 
 
-## Appendix: Classification pipeline diagram
+## 📋 Appendix - Classification pipeline diagram
 
 ![pipeline_schema](img/pipeline_schema_part_1.png)
 ![pipeline_schema](img/pipeline_schema_part_2.png)
