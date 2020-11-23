@@ -5,6 +5,7 @@
   - [Characteristics in the frequency domain](#characteristics-in-the-frequency-domain)
   - [Features based on the frequency sub-bands in the time domain](#features-based-on-the-frequency-sub-bands-in-the-time-domain)
 - [Methodology for classification model benchmarking and selection](#methodology-for-classification-model-benchmarking-and-selection)
+  - [Hidden Markov model](#hidden-markov-model)
   - [Results](#results)
 - [Appendix: Classification model diagram](#appendix-classification-model-diagram)
 
@@ -59,6 +60,15 @@ The classification model we have chosen is a Voting Classifier composed of a ran
 Since we are in the presence of hierarchical data, we had to take into account the individuals that make up the dataset, in order to avoid data leakage across our different set splits. Indeed, the train/test split is done by randomly selecting subjects (and all of their sleep sequences) from the original dataset. Similarly, for cross-validation, we specify groups so that the validation and training set does not contain data from the same subject at the same time.
 
 We initially targeted a few data classification algorithms, namely random forest, k-nearest neighbors, naïve Bayes, support vector classification and voting classifier. The results obtained for each of the models can be observed [here](https://github.com/PolyCortex/polydodo/blob/master/ai/models/). We can also see that for each models, we have added to the pipeline a normalization of the features with continuous values. In each step of the hyperparameters search, we also evaluated whether we obtained the best results, i.e. a clear improvement in the training time with a not very significant decrease in agreement, with or without a reduction in model size. For the dimension reduction, we evaluated whether to proceed with a linear discriminant analysis or a principal component analysis.
+
+### Hidden Markov model
+
+In order to automatically classify the sleep stages, one can observe the temporal dependency of the stages through a sleep sequence. Indeed, the sequence involves cycles between the different sleep stages previously listed. These cycles follow certain patterns that can be observed on larger and smaller scales. Thus, the literature shows promising results for models with recurrent neural networks as well as sequential probabilistic models. One such model is the Hidden Markov model. This model, similar to a first-order Markov model, establishes that all hidden states depend only on the hidden state at the previous period. However, this state is not a variable that is directly measured. Rather, it is the emissions that are observed, which themselves depend solely on the hidden state at the corresponding period of time.
+
+In the literature, different approaches are defined in order to apply a Hidden Markov model to the output of a classifier, or to a network that calculates the probabilities of each stage based only on EEG signals [Jiang et al., 2019] [Malafeev et al., 2018]. The chosen implementation consists in specifying the state hidden by the sleep stage manually scanned by medical electrophysiology.
+
+The measured variables are the stages predicted by the classifier, in our case a voting classifier composed of a random forest and a CVS. The transition and departure probability tables are calculated from the scoring data of the training and validation sets. The emission probabilities table is computed on the validation across all folds. Finally, the Viterbi algorithm is applied in order to find the most likely hidden state sequence given our emissions on our test set.
+
 
 ### Results 
 Full results and performance analysis are part of our react web-app available [here](https://polycortex.github.io/polydodo/#/performance)
