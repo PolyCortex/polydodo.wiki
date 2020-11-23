@@ -1,6 +1,6 @@
 # Polydodo wiki
 
-## Motivations
+## 💡 Motivations
 
 The initial reasons that led us to take an interest in sleep were the realization of the extreme popularity of sleep applications and [their low reliability and accuracy](https://www.huffpost.com/entry/sleep-tips_b_4792760). These are either unable to analyze sleep with accuracy or they simply give wrong results. Some mobile apps are problematic, as they often only use actigraphy and their sleep analysis algorithms are often kept under secret [A. Ong, A., & Gillespie, M ,. 2015]. So we started this project with the ambition to automatically classify sleep stages through a mobile application that uses electroencephalography (EEG). EEG is one of the most meaningful data to acquire in a polysomnography. We believe that by using EEG rather than actigraphy, we will be able to offer more reliable results than competing applications.
 
@@ -8,11 +8,11 @@ In addition, sleep analysis is a common practice in the medical community, as it
 
 Our approach is to analyze sleep by only looking at two EEG channels. It limits the number of electrodes to apply to only five (Fpz-Cz, Pz-Oz, driven ground on A2). Then, the automatic sleep scoring algorithm would provide accurate results in a matter of seconds.
 
-## Pandemic impacts on this project
+## ❗ Pandemic impacts on this project
 
 In the first place, our schedule did not allow us to create a mobile application with all the features of the most famous apps. We therefore decided to redirect our efforts to a web application that will serve as a prototype. However, due to the rescheduling of the 2020 NTX Students Club Competition, we decided to start working on this app.
 
-## Use cases
+## ❓ Use cases
 
 The following use case diagram explains how to proceed to the most central use case of our web app: visualize a sleep sequence that was recorded using an OpenBCI board.
 
