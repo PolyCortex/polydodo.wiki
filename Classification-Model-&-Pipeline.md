@@ -51,7 +51,7 @@ Each of the epochs were also transformed in the frequency domain using a fourier
 
 This change in space allowed us to extract characteristics such as the absolute power of each of the frequency bands defined in Table 1. We also calculated the relative power of each of these frequency bands. Another interesting characteristic that we extracted from the frequency domain is the spectral edge frequency difference. This type of characteristic has been shown to better discriminate REM from other sleep stages [Imtiaz and Rodriguez-Villegas, 2014].
 
-### Features based on the frequency sub-bands in the time domain
+### 🤿 Features based on the frequency sub-bands in the time domain
 IIR (Butterworth) filters were applied to the original signals in order to extract the different frequency sub-bands. On these sub-bands, we were able to use the average energy of the sub-bands, as an interesting feature for classification.
 
 ## 📈 Methodology for classification model benchmarking and selection
