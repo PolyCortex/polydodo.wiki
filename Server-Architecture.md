@@ -1,4 +1,4 @@
-Our server is composed of a single endpoint, that allows the classification of sleep stages based on EEG data. It is is therefore mainly composed of the data classification pipeline. Its architecture is described in length in the [Classification Model](https://github.com/PolyCortex/polydodo/wiki/Classification-Model) wiki page. 
+Our server is composed of a single endpoint, that allows the classification of sleep stages based on EEG data. It is is therefore mainly composed of the data classification pipeline. You can find a detailed diagram of it's parts at the end of this page. Its architecture is described in length in the [Classification Model](https://github.com/PolyCortex/polydodo/wiki/Classification-Model) wiki page. 
 
 In short, the stages of the pipeline are the following:
 1. Loading of the raw data
