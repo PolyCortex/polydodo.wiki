@@ -1,3 +1,8 @@
+- [🧊  Bloclibary suggested architecture](#--bloclibary-suggested-architecture)
+- [💡 Our architecture proposal](#-our-architecture-proposal)
+- [📁 Example of project structure:](#-example-of-project-structure)
+- [📚 Further readings](#-further-readings)
+
 The following proposed architecture is intended to maximize code re-usability between different Dart client applications. Since, we are using a no back-end architecture for our current app, it is specially important to increase code re-usability between all of the client applications.
 
 ## 🧊  Bloclibary suggested architecture
