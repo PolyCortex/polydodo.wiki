@@ -1,4 +1,4 @@
-## Web application
+## 💻 Web application
 
 ### Functional requirements
 
@@ -64,7 +64,7 @@
    * This download page should look like the one provided in the mockup.
    * The server must be available for linux, macOS and windows platforms and must be very easy to use.
 
-## Mobile application
+## 📱  Mobile application
 
 ### Functional requirements
 1. Import / Export of application data
