@@ -1,9 +1,10 @@
-## 💻 Web application
 - [💻 Web application](#-web-application)
   - [Functional requirements](#functional-requirements)
 - [📱  Mobile application](#--mobile-application)
   - [Functional requirements](#functional-requirements-1)
   - [Non-Functional requirements](#non-functional-requirements)
+
+## 💻 Web application
 ### Functional requirements
 
 1. Home Page
