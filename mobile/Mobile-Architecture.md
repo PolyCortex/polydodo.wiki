@@ -1,6 +1,6 @@
 The following proposed architecture is intended to maximize code re-usability between different Dart client applications. Since, we are using a no back-end architecture for our current app, it is specially important to increase code re-usability between all of the client applications.
 
-## bloclibary proposed architecture
+## 🧊  Bloclibary suggested architecture
 
 A good place to start when talking about app's architecture using the BLoCs library is the [bloclibrary advices on architecture](https://bloclibrary.dev/#/architecture):
 
@@ -8,7 +8,7 @@ A good place to start when talking about app's architecture using the BLoCs libr
 
 This architecture is great because it decouples the application and the infrastructure layer. However, this architecture has the disadvantage of coupling the business logic with the rest of the application logic by grouping it within the same layer (in the BLoCs layer). Since BLoCs are, in a way, linked to the view, it will sometime be different between clients (some client may decide to implement a form in different ways for example). Wouldn't it be better if we could have all of the business logic in its own layer. It would increase code re-usability since our bloc could change depending on the client but the business logic would be shared between all of them (and thus, change to our code base would only need to be made once). Just think about some cloud functions that would need to use the same business logic as our mobile and web app. We would not want them to use BLoCs... That is why an independent business logic layer is so important in our case. Also, it will enable us to switch from a client only architecture to a Dart back-end more easily, if we need and want to.
 
-## Our architecture proposal
+## 💡 Our architecture proposal
 
 This architecture is a mix of different things we found and discussed. It is mainly inspired by some of the DDD patterns and the dependency inversion principle.
 
@@ -18,15 +18,15 @@ The thing that is better with this one is that the application layer is complete
 
 Like we said having an independent domain layer also makes the business logic more "shareable" between different application layers.
 
-**View**:
+👓 **View**:
 
 - Pure dumb Flutter code without logic (we will try to perform data validation (like form validation) in the domain layer if this validation is linked to business logic rules). The view is specific to the framework and the platform (or can be shared between platform in case of Flutter).
 
-**Application**:
+🧠 **Application**:
 
 - BLoCs can be specific to the app or can be shared and reused between Dart based app. In the case of cloud functions, the function correspond to this layer (since we want our function to only be using the domain layer).
 
-**Domain**:
+💼 **Domain**:
 See [EvansClassification](https://martinfowler.com/bliki/EvansClassification.html)...
 
 - Entities:
@@ -36,7 +36,7 @@ See [EvansClassification](https://martinfowler.com/bliki/EvansClassification.htm
 - RepositoryInterfaces:
   - These interfaces implements the requirements for the repositories to meet. They make unit testing more easy to implement as it is easy to mock data providers using these interfaces.
 
-**Infrastructure**:
+🏗️ **Infrastructure**:
 
 - Repositories:
   - Their responsibility is to implement the interface provided by the domain and to create domain entities from the information returned by the data providers using DTOs. These implementations are simply "injected" in the application layer so they can be used there.
@@ -46,13 +46,13 @@ See [EvansClassification](https://martinfowler.com/bliki/EvansClassification.htm
   - Their role is to perform the CRUD operations and perform the link to the data sources (like firestore, SQL data bases, web API, mobile's native functionality, etc.)
   - Often not even from our code base (like the cloud_firestore library or libraries that offer an interface to a phone's native features for example).
 
-**External services**:
+🌐 **External services**:
 
 - These are things that do not come from our code base. E.g.: phone native features like camera, file system, geolocation, etc. Web API and databases are also obvious external services.
 
 Such a rigorous layered architecture may seems like a bit exaggerated but remember this enables us to share our code between multiple platforms and framework and that it enables us to not use any kind of back-end for our app.
 
-## Example of project structure:
+## 📁 Example of project structure:
 
 (This is just an example, to get the idea...) Let's say we need a folder structure to support Flutter mobile and web with some specific features for the mobile version and some other for the web one.
 
@@ -88,7 +88,7 @@ my_app/lib/src/
     └── application/
 ```
 
-## Further readings
+## 📚 Further readings
 
 These were the main sources of inspiration for this architecture:
 
