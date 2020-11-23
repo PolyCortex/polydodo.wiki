@@ -5,9 +5,9 @@
   - [〽️ Frequency domain features](#️-frequency-domain-features)
   - [Features based on the frequency sub-bands in the time domain](#features-based-on-the-frequency-sub-bands-in-the-time-domain)
 - [📈 Methodology for classification model benchmarking and selection](#-methodology-for-classification-model-benchmarking-and-selection)
-  - [Hidden Markov model](#hidden-markov-model)
-  - [Results](#results)
-- [Appendix: Classification pipeline diagram](#appendix-classification-pipeline-diagram)
+  - [🔗 Hidden Markov model](#hidden-markov-model)
+  - [🏆 Results](#results)
+- [📋 Appendix: Classification pipeline diagram](#appendix-classification-pipeline-diagram)
 
 ## 🔬 Scientific and technical context of sleep classification
 Currently, the standard for sleep stage classification in the medical field is manual classification of signals over time according to the [AASM](https://github.com/PolyCortex/polydodo/wiki/Glossary#aasm) classification guide. As mentioned in the context of the project, the certification rate among technicians who perform this work is 82.6% [Rosenberg and Van Hout, 2013]. This relatively low certification rate may explain why automatic classification methods have not yet been able to penetrate this field.
@@ -61,7 +61,7 @@ Since we are in the presence of hierarchical data, we had to take into account t
 
 We initially targeted a few data classification algorithms, namely random forest, k-nearest neighbors, naïve Bayes, support vector classification and voting classifier. The results obtained for each of the models can be observed [here](https://github.com/PolyCortex/polydodo/blob/master/ai/models/). We can also see that for each models, we have added to the pipeline a normalization of the features with continuous values. In each step of the hyperparameters search, we also evaluated whether we obtained the best results, i.e. a clear improvement in the training time with a not very significant decrease in agreement, with or without a reduction in model size. For the dimension reduction, we evaluated whether to proceed with a linear discriminant analysis or a principal component analysis.
 
-### Hidden Markov model
+### 🔗 Hidden Markov model
 
 In order to automatically classify the sleep stages, one can observe the temporal dependency of the stages through a sleep sequence. Indeed, the sequence involves cycles between the different sleep stages previously listed. These cycles follow certain patterns that can be observed on larger and smaller scales. Thus, the literature shows promising results for models with recurrent neural networks as well as sequential probabilistic models. One such model is the Hidden Markov model. This model, similar to a first-order Markov model, establishes that all hidden states depend only on the hidden state at the previous period. However, this state is not a variable that is directly measured. Rather, it is the emissions that are observed, which themselves depend solely on the hidden state at the corresponding period of time.
 
