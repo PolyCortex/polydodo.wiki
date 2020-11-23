@@ -8,6 +8,8 @@
   - [🔗 Hidden Markov model](#-hidden-markov-model)
   - [🏆 Results](#-results)
 
+ℹ️ To view the classification pipeline and server architecture's diagram, head to the [Server architecture](https://github.com/PolyCortex/polydodo/wiki/Server-Architecture) section.
+
 ## 🔬 Scientific and technical context of sleep classification
 Currently, the standard for sleep stage classification in the medical field is manual classification of signals over time according to the [AASM](https://github.com/PolyCortex/polydodo/wiki/Glossary#aasm) classification guide. As mentioned in the context of the project, the [inter-scorer agreement](https://en.wikipedia.org/wiki/Inter-rater_reliability) 
 amongst technicians who perform this work is 82.6% [Rosenberg and Van Hout, 2013]. This relatively low inter-scoring rate may explain why automatic classification methods have not yet been able to penetrate this field.
