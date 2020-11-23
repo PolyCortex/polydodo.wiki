@@ -1,5 +1,3 @@
-# CI/CD
-
 In order to minimize manual labor and avoid potential errors when building and deploying `Polydodo`, a CI/CD system is used.
 
 The system needs to accomplish the following tasks:
