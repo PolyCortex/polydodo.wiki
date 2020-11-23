@@ -3,7 +3,7 @@
 American Academy Sleep Medicine  
 ***
 #### EEG
-Electroencephalogram  
+Electroencephalogram or Electroencephalography
 ***
 #### Hypnogram
 Graph allowing to visualize the different phases of sleep according to the time spent during a sleep sequence.  
