@@ -17,4 +17,4 @@ In the first place, our schedule did not allow us to create a mobile application
 The following use case diagram explains how to proceed to the most central use case of our web app: visualize a sleep sequence that was recorded using an OpenBCI board.
 
 ![Use case diagram for visualize a sleep sequence](img/use_case.png)
-Figure 1. Use case diagram for the web client.
+<p align="center"> Figure 1. Use case diagram for the web client. <p>
