@@ -3,7 +3,7 @@
 - [🔍 Feature extraction](#-feature-extraction)
   - [⌛ Time-domain features](#-time-domain-features)
   - [〽️ Frequency domain features](#️-frequency-domain-features)
-  - [Features based on the frequency sub-bands in the time domain](#features-based-on-the-frequency-sub-bands-in-the-time-domain)
+  - [🤿 Features based on the frequency sub-bands in the time domain](#features-based-on-the-frequency-sub-bands-in-the-time-domain)
 - [📈 Methodology for classification model benchmarking and selection](#-methodology-for-classification-model-benchmarking-and-selection)
   - [🔗 Hidden Markov model](#hidden-markov-model)
   - [🏆 Results](#results)
