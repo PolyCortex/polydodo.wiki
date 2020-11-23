@@ -9,7 +9,7 @@ In short, the stages of the pipeline are the following:
 7. Post-processing
 8. Metrics calculation
 
-Our architecture meets the need to support different acquisition boards (which have different sampling frequencies) and different data formats. In fact, since the first step in the pipeline is to standardize the data in the same format (i.e. an mne.RawArray object), the rest of the pipeline is agnostic of the original data format, platform and acquisition card. Again, for more information on the choices behind this classification pipeline, the [Classification Model](https://github.com/PolyCortex/polydodo/wiki/Classification-Model) wiki page contains detailed explanations of the steps taken to develop our model for classifying EEG data into sleep stages.
+Our architecture meets the need to support different acquisition boards (which have different sampling frequencies) and different data formats. In fact, since the first step in the pipeline is to standardize the data in the same format (i.e. an mne.RawArray object), the rest of the pipeline is agnostic of the original data format, platform and acquisition card. Again, for more information on the choices behind this classification pipeline, the [Classification Model](https://github.com/PolyCortex/polydodo/wiki/Classification-Model-&-Pipeline) wiki page contains detailed explanations of the steps taken to develop our model for classifying EEG data into sleep stages.
 
 ## Classification pipeline diagram
 
