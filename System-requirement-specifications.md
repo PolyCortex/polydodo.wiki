@@ -61,7 +61,7 @@
    * Offer the user a review of the methods for classifying sleep stages, based on the rate of agreement between electrophysiologists: "Sleep stage agreement averaged 82.6%. "[Rosenberg and Van Hout, 2013].
 
 1. Classification and data processing server
-   * The automatic classification must be done on a python server and implement the supplied sklearn model. This must be restored using pickle.
+   * The automatic classification must be done on a python server and implement the supplied sklearn model.
    * This server must make it possible to retrieve the sleep metrics used in 1.1.4.2.
 
 1. Server download page
